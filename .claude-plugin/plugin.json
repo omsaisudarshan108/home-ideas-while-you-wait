@@ -1,0 +1,22 @@
+{
+  "name": "home-ideas-while-you-wait",
+  "displayName": "Home Ideas While You Wait",
+  "version": "0.1.0",
+  "description": "Creative, educational ideas for first-time home buying, paying off a mortgage faster, building a real estate portfolio, cheap land plus a tiny or prefab home, and lowering rent, with current rates and prices checked on the web.",
+  "author": {
+    "name": "Sudarshan"
+  },
+  "license": "MIT",
+  "keywords": [
+    "home buying",
+    "first-time buyer",
+    "mortgage",
+    "real estate",
+    "tiny home",
+    "prefab",
+    "land",
+    "rent",
+    "waiting"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
